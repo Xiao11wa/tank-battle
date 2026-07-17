@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tank Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="game-header">
+      <h1>🎮 Tank Battle</h1>
+      <div class="stats">
+        <div class="stat">
+          <span class="label">Score</span>
+          <span id="score">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">Lives</span>
+          <span id="lives">3</span>
+        </div>
+        <div class="stat">
+          <span class="label">Level</span>
+          <span id="level">1</span>
+        </div>
+        <div class="stat">
+          <span class="label">Enemies</span>
+          <span id="enemies">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="780" height="600"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="overlay-content">
+          <h2 id="overlayTitle">TANK BATTLE</h2>
+          <p id="overlayText">Use WASD / Arrow keys to move · SPACE to shoot</p>
+          <button id="startBtn" class="btn primary">START GAME</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="game-footer">
+      <p>Controls: <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or <kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> move · <kbd>Space</kbd> fire</p>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
